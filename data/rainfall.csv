@@ -19511,3 +19511,15 @@ run_ts_ist,location,lat,lon,line,obs_time,precip_mm,rain_mm,source
 2026-11-29 22:32:02,Kalyan,19.243,73.13,CR,2026-11-29T22:30,0.0,0.0,open-meteo
 2026-11-29 22:32:02,Chunnabhatti,19.046,72.875,Harbour-hotspot,2026-11-29T22:30,0.0,0.0,open-meteo
 2026-11-29 22:32:02,Matunga,19.027,72.852,CR-hotspot,2026-11-29T22:30,0.0,0.0,open-meteo
+2026-11-30 04:44:43,Churchgate,18.935,72.827,WR,,,,open-meteo-ERR
+2026-11-30 04:44:43,Dadar,19.018,72.844,WR/CR,,,,open-meteo-ERR
+2026-11-30 04:44:43,Andheri,19.119,72.846,WR,,,,open-meteo-ERR
+2026-11-30 04:44:43,Borivali,19.231,72.857,WR,,,,open-meteo-ERR
+2026-11-30 04:44:43,Virar,19.455,72.811,WR,,,,open-meteo-ERR
+2026-11-30 04:44:43,CSMT,18.94,72.835,CR,,,,open-meteo-ERR
+2026-11-30 04:44:43,Sion,19.043,72.862,CR-hotspot,,,,open-meteo-ERR
+2026-11-30 04:44:43,Kurla,19.065,72.879,CR-hotspot,,,,open-meteo-ERR
+2026-11-30 04:44:43,Thane,19.186,72.975,CR,,,,open-meteo-ERR
+2026-11-30 04:44:43,Kalyan,19.243,73.13,CR,,,,open-meteo-ERR
+2026-11-30 04:44:43,Chunnabhatti,19.046,72.875,Harbour-hotspot,,,,open-meteo-ERR
+2026-11-30 04:44:43,Matunga,19.027,72.852,CR-hotspot,,,,open-meteo-ERR
